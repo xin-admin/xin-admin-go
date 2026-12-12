@@ -19,7 +19,7 @@
 
 ## 项目简介
 
-**XinAdmin Go** 是 XinAdmin V4 的 Go 全栈实现版本，基于 **Laravel for Go (`go.laravel.com`) + Inertia.js v3 + React 19 + Ant Design v6 + Tailwind CSS v4** 构建。项目在保留与 `xin-admin-laravel` 一致的数据表结构、API 契约与前端交互体验的同时，获得 Go 单二进制部署、低内存占用与强类型编译校验的优势。
+**XinAdmin Go** 是 XinAdmin 的 Go 全栈实现版本，基于 **Laravel for Go (`go.laravel.com`) + Inertia.js v3 + React 19 + Ant Design v6 + Tailwind CSS v4** 构建。项目在保留与 `xin-admin-laravel` 一致的数据表结构、API 契约与前端交互体验的同时，获得 Go 单二进制部署、低内存占用与强类型编译校验的优势。
 
 框架内置**前后台双守卫隔离认证**、**细粒度 RBAC 权限系统**、**四种可实时切换的后台导航布局与主题引擎**，以及基于内置 **Reverb** 服务的 WebSocket 实时通知公告推送，支持 **MySQL** 与 **SQLite** 数据库开箱即用。
 

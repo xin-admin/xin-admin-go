@@ -207,7 +207,7 @@ const SettingDrawer: React.FC = () => {
                 <Flex align="center" gap={8}>
                     <span>外观与布局</span>
                     <Typography.Text type="secondary" className="text-xs font-normal">
-                        XinAdmin V4
+                        XinAdmin
                     </Typography.Text>
                 </Flex>
             }

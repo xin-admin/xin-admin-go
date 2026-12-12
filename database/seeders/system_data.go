@@ -254,13 +254,6 @@ func seedNotices(ctx context.Context) error {
 		remark  string
 	}{
 		{
-			title:   "温馨提醒：XinAdmin V4 新版本已正式发布",
-			kind:    models.NoticeTypeAnnouncement,
-			status:  models.NoticeStatusNormal,
-			content: "欢迎使用 XinAdmin V4 管理后台。\n\n本次更新内容包括：\n1. 新增前台用户管理与通知公告模块；\n2. 统一后台表格操作栏与默认居中排版；\n3. 升级外观与布局抽屉，支持四种导航模式实时切换。",
-			remark:  "系统初始发布公告",
-		},
-		{
 			title:   "维护通知：每周日凌晨 02:00 例行数据备份",
 			kind:    models.NoticeTypeNotice,
 			status:  models.NoticeStatusNormal,

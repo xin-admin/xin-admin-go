@@ -9,7 +9,7 @@ export interface BrandColorPreset {
 }
 
 /**
- * XinAdmin V4 精选品牌色板（均经过亮/暗双模式对比度验证）
+ * XinAdmin 精选品牌色板（均经过亮/暗双模式对比度验证）
  */
 export const BRAND_COLOR_PRESETS: BrandColorPreset[] = [
     { key: 'indigo', name: '靛蓝', color: '#4f46e5' },
@@ -40,7 +40,7 @@ const FONT_FAMILY =
     "'Instrument Sans', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif";
 
 /**
- * 根据亮/暗模式与极简偏好推导 XinAdmin V4 完整表面色板与几何约定
+ * 根据亮/暗模式与极简偏好推导 XinAdmin 完整表面色板与几何约定
  */
 export function resolveXinPalette(
     resolvedAppearance: ResolvedAppearance,
@@ -68,7 +68,7 @@ export function resolveXinPalette(
 }
 
 /**
- * 生成 XinAdmin V4 统一的 Ant Design 6 ThemeConfig
+ * 生成 XinAdmin 统一的 Ant Design 6 ThemeConfig
  */
 export function buildXinAntdTheme(
     resolvedAppearance: ResolvedAppearance,

@@ -16,7 +16,7 @@ const FooterRender: React.FC = () => {
                 color: palette.textSecondary,
             }}
         >
-            <div className="flex w-full items-center justify-center text-xs">XinAdmin V4 · © {currentYear}</div>
+            <div className="flex w-full items-center justify-center text-xs">XinAdmin · © {currentYear}</div>
         </Footer>
     );
 };
