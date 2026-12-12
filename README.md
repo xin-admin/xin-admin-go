@@ -11,6 +11,8 @@
 [![Ant Design](https://img.shields.io/badge/Ant%20Design-v6-0170FE?logo=antdesign&logoColor=white)](https://ant.design/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](#开源协议)
 
+**简体中文** · [English](./README.en.md)
+
 [官方网站](https://xinadmin.cn) · [在线演示](https://demo.xinadmin.cn) · [PHP 版本 (xin-admin-laravel)](https://github.com/xin-admin/xin-admin-laravel)
 
 </div>
